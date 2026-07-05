@@ -1,0 +1,1365 @@
+Dependencies for Project 'remote_hal', Target 'remote_hal': (DO NOT MODIFY !)
+CompilerVersion: 5060960::V5.06 update 7 (build 960)::.\ARMCC
+F (startup_stm32f103xb.s)(0x6A360AB3)(--cpu Cortex-M3 -g --apcs=interwork --pd "__MICROLIB SETA 1"-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include--pd "__UVISION_VERSION SETA 538" --pd "_RTE_ SETA 1" --pd "STM32F10X_MD SETA 1" --pd "_RTE_ SETA 1"--list startup_stm32f103xb.lst --xref -o .\remote_hal\startup_stm32f103xb.o --depend .\remote_hal\startup_stm32f103xb.d)
+F (../Core/Src/main.c)(0x6A360AB2)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\main.o --omf_browse .\remote_hal\main.crf --depend .\remote_hal\main.d)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+I (../Core/Inc/adc.h)(0x6A360AB1)
+I (../Core/Inc/dma.h)(0x6A360AB1)
+I (../Core/Inc/spi.h)(0x6A34B2EC)
+I (../Core/Inc/usart.h)(0x6A336232)
+I (../Core/Inc/gpio.h)(0x6A3226F6)
+I (./Application/App_freeRTOS_Task.h)(0x6A48D38E)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+I (./common/Com_debug.h)(0x6A329F36)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x65B12E24)
+I (D:\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x65B12E2C)
+I (./interface/Int_IP5305T.h)(0x6A3370F1)
+I (./interface/Int_SI24R1.h)(0x6A393F03)
+I (./Application/App_process_data.h)(0x6A3940C3)
+I (./interface/Int_joystick.h)(0x6A360C13)
+I (./interface/Int_key.h)(0x6A360777)
+I (./common/Com_tool.h)(0x6A36BEEB)
+I (./Application/App_transmit_data.h)(0x6A394268)
+I (./Application/App_display.h)(0x6A48E63F)
+I (.\interface\oled\Int_OLED.h)(0x6A48CD86)
+F (../Core/Src/gpio.c)(0x6A360AB1)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\gpio.o --omf_browse .\remote_hal\gpio.crf --depend .\remote_hal\gpio.d)
+I (../Core/Inc/gpio.h)(0x6A3226F6)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Core/Src/adc.c)(0x6A360AB1)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\adc.o --omf_browse .\remote_hal\adc.crf --depend .\remote_hal\adc.d)
+I (../Core/Inc/adc.h)(0x6A360AB1)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Core/Src/dma.c)(0x6A360AB1)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\dma.o --omf_browse .\remote_hal\dma.crf --depend .\remote_hal\dma.d)
+I (../Core/Inc/dma.h)(0x6A360AB1)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Core/Src/spi.c)(0x6A34B2EB)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\spi.o --omf_browse .\remote_hal\spi.crf --depend .\remote_hal\spi.d)
+I (../Core/Inc/spi.h)(0x6A34B2EC)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Core/Src/usart.c)(0x6A336232)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\usart.o --omf_browse .\remote_hal\usart.crf --depend .\remote_hal\usart.d)
+I (../Core/Inc/usart.h)(0x6A336232)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Core/Src/stm32f1xx_it.c)(0x6A360AB1)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_it.o --omf_browse .\remote_hal\stm32f1xx_it.crf --depend .\remote_hal\stm32f1xx_it.d)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_it.h)(0x6A360AB1)
+I (./freeRTOS/include/freeRTOS.h)(0x64020E50)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+F (../Core/Src/stm32f1xx_hal_msp.c)(0x6A3226F7)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_msp.o --omf_browse .\remote_hal\stm32f1xx_hal_msp.crf --depend .\remote_hal\stm32f1xx_hal_msp.d)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_gpio_ex.o --omf_browse .\remote_hal\stm32f1xx_hal_gpio_ex.crf --depend .\remote_hal\stm32f1xx_hal_gpio_ex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_adc.o --omf_browse .\remote_hal\stm32f1xx_hal_adc.crf --depend .\remote_hal\stm32f1xx_hal_adc.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_adc_ex.o --omf_browse .\remote_hal\stm32f1xx_hal_adc_ex.crf --depend .\remote_hal\stm32f1xx_hal_adc_ex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal.o --omf_browse .\remote_hal\stm32f1xx_hal.crf --depend .\remote_hal\stm32f1xx_hal.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_rcc.o --omf_browse .\remote_hal\stm32f1xx_hal_rcc.crf --depend .\remote_hal\stm32f1xx_hal_rcc.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_rcc_ex.o --omf_browse .\remote_hal\stm32f1xx_hal_rcc_ex.crf --depend .\remote_hal\stm32f1xx_hal_rcc_ex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_gpio.o --omf_browse .\remote_hal\stm32f1xx_hal_gpio.crf --depend .\remote_hal\stm32f1xx_hal_gpio.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_dma.o --omf_browse .\remote_hal\stm32f1xx_hal_dma.crf --depend .\remote_hal\stm32f1xx_hal_dma.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_cortex.o --omf_browse .\remote_hal\stm32f1xx_hal_cortex.crf --depend .\remote_hal\stm32f1xx_hal_cortex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_pwr.o --omf_browse .\remote_hal\stm32f1xx_hal_pwr.crf --depend .\remote_hal\stm32f1xx_hal_pwr.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_flash.o --omf_browse .\remote_hal\stm32f1xx_hal_flash.crf --depend .\remote_hal\stm32f1xx_hal_flash.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_flash_ex.o --omf_browse .\remote_hal\stm32f1xx_hal_flash_ex.crf --depend .\remote_hal\stm32f1xx_hal_flash_ex.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_exti.o --omf_browse .\remote_hal\stm32f1xx_hal_exti.crf --depend .\remote_hal\stm32f1xx_hal_exti.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_spi.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_spi.o --omf_browse .\remote_hal\stm32f1xx_hal_spi.crf --depend .\remote_hal\stm32f1xx_hal_spi.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stm32f1xx_hal_uart.o --omf_browse .\remote_hal\stm32f1xx_hal_uart.crf --depend .\remote_hal\stm32f1xx_hal_uart.d)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (../Core/Src/system_stm32f1xx.c)(0x6A32245F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\system_stm32f1xx.o --omf_browse .\remote_hal\system_stm32f1xx.crf --depend .\remote_hal\system_stm32f1xx.d)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (.\common\Com_debug.c)(0x6A3362B8)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\com_debug.o --omf_browse .\remote_hal\com_debug.crf --depend .\remote_hal\com_debug.d)
+I (common\Com_debug.h)(0x6A329F36)
+I (../Core/Inc/usart.h)(0x6A336232)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x65B12E24)
+I (D:\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x65B12E2C)
+F (.\common\Com_debug.h)(0x6A329F36)()
+F (.\common\Com_tool.c)(0x6A36BF66)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\com_tool.o --omf_browse .\remote_hal\com_tool.crf --depend .\remote_hal\com_tool.d)
+I (common\Com_tool.h)(0x6A36BEEB)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (.\common\Com_tool.h)(0x6A36BEEB)()
+F (.\freeRTOS\croutine.c)(0x64020E50)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\croutine.o --omf_browse .\remote_hal\croutine.crf --depend .\remote_hal\croutine.d)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+I (./freeRTOS/include/croutine.h)(0x64020E50)
+F (.\freeRTOS\event_groups.c)(0x64020E50)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\event_groups.o --omf_browse .\remote_hal\event_groups.crf --depend .\remote_hal\event_groups.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+I (./freeRTOS/include/timers.h)(0x64020E50)
+I (./freeRTOS/include/event_groups.h)(0x64020E50)
+F (.\freeRTOS\FreeRTOSConfig.h)(0x6A32BD91)()
+F (.\freeRTOS\list.c)(0x64020E50)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\list.o --omf_browse .\remote_hal\list.crf --depend .\remote_hal\list.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+F (.\freeRTOS\queue.c)(0x64020E50)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\queue.o --omf_browse .\remote_hal\queue.crf --depend .\remote_hal\queue.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x65B12E1C)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+I (./freeRTOS/include/queue.h)(0x64020E50)
+F (.\freeRTOS\stream_buffer.c)(0x64020E50)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\stream_buffer.o --omf_browse .\remote_hal\stream_buffer.crf --depend .\remote_hal\stream_buffer.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x65B12E1C)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+I (./freeRTOS/include/stream_buffer.h)(0x64020E50)
+F (.\freeRTOS\tasks.c)(0x64020E50)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\tasks.o --omf_browse .\remote_hal\tasks.crf --depend .\remote_hal\tasks.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x65B12E1C)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+I (./freeRTOS/include/timers.h)(0x64020E50)
+I (./freeRTOS/include/stack_macros.h)(0x64020E50)
+F (.\freeRTOS\timers.c)(0x64020E50)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\timers.o --omf_browse .\remote_hal\timers.crf --depend .\remote_hal\timers.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+I (./freeRTOS/include/queue.h)(0x64020E50)
+I (./freeRTOS/include/timers.h)(0x64020E50)
+F (.\freeRTOS\include\atomic.h)(0x64020E50)()
+F (.\freeRTOS\include\croutine.h)(0x64020E50)()
+F (.\freeRTOS\include\deprecated_definitions.h)(0x64020E50)()
+F (.\freeRTOS\include\event_groups.h)(0x64020E50)()
+F (.\freeRTOS\include\FreeRTOS.h)(0x64020E50)()
+F (.\freeRTOS\include\list.h)(0x64020E50)()
+F (.\freeRTOS\include\message_buffer.h)(0x64020E50)()
+F (.\freeRTOS\include\mpu_prototypes.h)(0x64020E50)()
+F (.\freeRTOS\include\mpu_wrappers.h)(0x64020E50)()
+F (.\freeRTOS\include\portable.h)(0x64020E50)()
+F (.\freeRTOS\include\projdefs.h)(0x64020E50)()
+F (.\freeRTOS\include\queue.h)(0x64020E50)()
+F (.\freeRTOS\include\semphr.h)(0x64020E50)()
+F (.\freeRTOS\include\stack_macros.h)(0x64020E50)()
+F (.\freeRTOS\include\StackMacros.h)(0x64020E50)()
+F (.\freeRTOS\include\stream_buffer.h)(0x64020E50)()
+F (.\freeRTOS\include\task.h)(0x64020E50)()
+F (.\freeRTOS\include\timers.h)(0x64020E50)()
+F (.\freeRTOS\portable\heap_4.c)(0x64020E50)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\heap_4.o --omf_browse .\remote_hal\heap_4.crf --depend .\remote_hal\heap_4.d)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (D:\Keil_v5\ARM\ARMCC\include\string.h)(0x65B12E1C)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+F (.\freeRTOS\portable\port.c)(0x64020E50)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\port.o --omf_browse .\remote_hal\port.crf --depend .\remote_hal\port.d)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+F (.\freeRTOS\portable\portmacro.h)(0x64020E50)()
+F (.\Application\App_freeRTOS_Task.c)(0x6A4A50F7)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\app_freertos_task.o --omf_browse .\remote_hal\app_freertos_task.crf --depend .\remote_hal\app_freertos_task.d)
+I (Application\App_freeRTOS_Task.h)(0x6A48D38E)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+I (./common/Com_debug.h)(0x6A329F36)
+I (../Core/Inc/usart.h)(0x6A336232)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x65B12E24)
+I (D:\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x65B12E2C)
+I (./interface/Int_IP5305T.h)(0x6A3370F1)
+I (./interface/Int_SI24R1.h)(0x6A393F03)
+I (../Core/Inc/spi.h)(0x6A34B2EC)
+I (Application\App_process_data.h)(0x6A3940C3)
+I (./interface/Int_joystick.h)(0x6A360C13)
+I (../Core/Inc/adc.h)(0x6A360AB1)
+I (./interface/Int_key.h)(0x6A360777)
+I (./common/Com_tool.h)(0x6A36BEEB)
+I (Application\App_transmit_data.h)(0x6A394268)
+I (Application\App_display.h)(0x6A48E63F)
+I (.\interface\oled\Int_OLED.h)(0x6A48CD86)
+I (../Core/Inc/gpio.h)(0x6A3226F6)
+F (.\Application\APP_process_data.c)(0x6A394D55)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\app_process_data.o --omf_browse .\remote_hal\app_process_data.crf --depend .\remote_hal\app_process_data.d)
+I (Application\APP_process_data.h)(0x6A3940C3)
+I (./common/Com_debug.h)(0x6A329F36)
+I (../Core/Inc/usart.h)(0x6A336232)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x65B12E24)
+I (D:\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x65B12E2C)
+I (./interface/Int_joystick.h)(0x6A360C13)
+I (../Core/Inc/adc.h)(0x6A360AB1)
+I (./interface/Int_key.h)(0x6A360777)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+I (./common/Com_tool.h)(0x6A36BEEB)
+F (.\Application\App_transmit_data.c)(0x6A4A543B)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\app_transmit_data.o --omf_browse .\remote_hal\app_transmit_data.crf --depend .\remote_hal\app_transmit_data.d)
+I (Application\App_transmit_data.h)(0x6A394268)
+I (./interface/Int_SI24R1.h)(0x6A393F03)
+I (../Core/Inc/spi.h)(0x6A34B2EC)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+I (./common/Com_debug.h)(0x6A329F36)
+I (../Core/Inc/usart.h)(0x6A336232)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x65B12E24)
+I (D:\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x65B12E2C)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+I (Application\APP_process_data.h)(0x6A3940C3)
+I (./interface/Int_joystick.h)(0x6A360C13)
+I (../Core/Inc/adc.h)(0x6A360AB1)
+I (./interface/Int_key.h)(0x6A360777)
+I (./common/Com_tool.h)(0x6A36BEEB)
+F (.\Application\App_display.c)(0x6A4A5595)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\app_display.o --omf_browse .\remote_hal\app_display.crf --depend .\remote_hal\app_display.d)
+I (Application\App_display.h)(0x6A48E63F)
+I (.\interface\oled\Int_OLED.h)(0x6A48CD86)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+I (../Core/Inc/gpio.h)(0x6A3226F6)
+I (./interface/Int_SI24R1.h)(0x6A393F03)
+I (../Core/Inc/spi.h)(0x6A34B2EC)
+I (./common/Com_debug.h)(0x6A329F36)
+I (../Core/Inc/usart.h)(0x6A336232)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x65B12E24)
+I (D:\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x65B12E2C)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+I (Application\APP_process_data.h)(0x6A3940C3)
+I (./interface/Int_joystick.h)(0x6A360C13)
+I (../Core/Inc/adc.h)(0x6A360AB1)
+I (./interface/Int_key.h)(0x6A360777)
+I (./common/Com_tool.h)(0x6A36BEEB)
+F (.\interface\Int_IP5305T.c)(0x6A3371F2)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\int_ip5305t.o --omf_browse .\remote_hal\int_ip5305t.crf --depend .\remote_hal\int_ip5305t.d)
+I (interface\Int_IP5305T.h)(0x6A3370F1)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+F (.\interface\Int_SI24R1.c)(0x6A3604D1)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\int_si24r1.o --omf_browse .\remote_hal\int_si24r1.crf --depend .\remote_hal\int_si24r1.d)
+I (interface\Int_SI24R1.h)(0x6A393F03)
+I (../Core/Inc/spi.h)(0x6A34B2EC)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+I (./common/Com_debug.h)(0x6A329F36)
+I (../Core/Inc/usart.h)(0x6A336232)
+I (D:\Keil_v5\ARM\ARMCC\include\stdio.h)(0x65B12E24)
+I (D:\Keil_v5\ARM\ARMCC\include\stdarg.h)(0x65B12E2C)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+F (.\interface\Int_key.c)(0x6A360773)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\int_key.o --omf_browse .\remote_hal\int_key.crf --depend .\remote_hal\int_key.d)
+I (interface\Int_key.h)(0x6A360777)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+I (./freeRTOS/include/FreeRTOS.h)(0x64020E50)
+I (./freeRTOS/FreeRTOSConfig.h)(0x6A32BD91)
+I (./freeRTOS/include/projdefs.h)(0x64020E50)
+I (./freeRTOS/include/portable.h)(0x64020E50)
+I (./freeRTOS/include/deprecated_definitions.h)(0x64020E50)
+I (./freeRTOS/portable/portmacro.h)(0x64020E50)
+I (./freeRTOS/include/mpu_wrappers.h)(0x64020E50)
+I (./freeRTOS/include/task.h)(0x64020E50)
+I (./freeRTOS/include/list.h)(0x64020E50)
+F (.\interface\Int_joystick.c)(0x6A36B6FF)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\int_joystick.o --omf_browse .\remote_hal\int_joystick.crf --depend .\remote_hal\int_joystick.d)
+I (interface\Int_joystick.h)(0x6A360C13)
+I (../Core/Inc/adc.h)(0x6A360AB1)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+F (.\interface\oled\Int_font.c)(0x6A48CB1F)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\int_font.o --omf_browse .\remote_hal\int_font.crf --depend .\remote_hal\int_font.d)
+I (interface\oled\Int_font.h)(0x6A48CA18)
+F (.\interface\oled\Int_font.h)(0x6A48CA18)()
+F (.\interface\oled\Int_OLED.c)(0x6A48CB55)(--c99 -c --cpu Cortex-M3 -D__MICROLIB -g -O0 --apcs=interwork --split_sections -I ../Core/Inc -I ../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy -I ../Drivers/STM32F1xx_HAL_Driver/Inc -I ../Drivers/CMSIS/Device/ST/STM32F1xx/Include -I ../Drivers/CMSIS/Include -I ./common -I ./freeRTOS -I ./freeRTOS/include -I ./freeRTOS/portable -I ./Application -I ./interface -I .\interface\oled-I.\RTE\_remote_hal-ID:\Users\wangq\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include-ID:\Users\wangq\AppData\Local\Arm\Packs\Keil\STM32F1xx_DFP\2.4.1\Device\Include-D__UVISION_VERSION="538" -D_RTE_ -DSTM32F10X_MD -D_RTE_ -DUSE_HAL_DRIVER -DSTM32F103xB-o .\remote_hal\int_oled.o --omf_browse .\remote_hal\int_oled.crf --depend .\remote_hal\int_oled.d)
+I (interface\oled\Int_OLED.h)(0x6A48CD86)
+I (../Core/Inc/main.h)(0x6A35FCB6)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal.h)(0x6A32245F)
+I (../Core/Inc/stm32f1xx_hal_conf.h)(0x6A360AB2)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_def.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f1xx.h)(0x6A32245F)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/stm32f103xb.h)(0x6A32245F)
+I (../Drivers/CMSIS/Include/core_cm3.h)(0x6A322454)
+I (D:\Keil_v5\ARM\ARMCC\include\stdint.h)(0x65B12E26)
+I (../Drivers/CMSIS/Include/cmsis_version.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_compiler.h)(0x6A322454)
+I (../Drivers/CMSIS/Include/cmsis_armcc.h)(0x6A322454)
+I (../Drivers/CMSIS/Device/ST/STM32F1xx/Include/system_stm32f1xx.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy/stm32_hal_legacy.h)(0x6A32245F)
+I (D:\Keil_v5\ARM\ARMCC\include\stddef.h)(0x65B12E28)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_rcc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_gpio_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_exti.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_dma_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_cortex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_adc_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_flash_ex.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_pwr.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_spi.h)(0x6A32245F)
+I (../Drivers/STM32F1xx_HAL_Driver/Inc/stm32f1xx_hal_uart.h)(0x6A32245F)
+I (../Core/Inc/gpio.h)(0x6A3226F6)
+I (D:\Keil_v5\ARM\ARMCC\include\stdlib.h)(0x65B12E22)
+I (interface\oled\Int_font.h)(0x6A48CA18)
+F (.\interface\oled\Int_OLED.h)(0x6A48CD86)()
